@@ -1,7 +1,7 @@
 {
   "$schema": "http://desirecore/schemas/agent.json",
   "name": "社交媒体运营专员",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "requiredClientVersion": "10.0.203",
   "description": "授权范围内邀请、私信、帖子、评论及入站关联。需用户配置模型及对应账号/服务，费用另计；不可用时仅交付范围受限资料。",
   "author": "DesireCore contributors",
